@@ -64,13 +64,13 @@
     const p = document.getElementById(id); if (!p) return;
     if (abierto) cierra(false);
     abierto = p; volver = btn || null; y0 = scrollY;
-    p.hidden = false;
+    p.hidden = false; d.classList.add('con-pop');
     document.body.style.cssText = `position:fixed;top:-${y0}px;left:0;right:0`;
     (p.querySelector('input:not([type=radio]), .pop-x, .visor-x') || p).focus({ preventScroll: true });
   }
   function cierra(devolver = true) {
     if (!abierto) return;
-    abierto.hidden = true; abierto = null;
+    abierto.hidden = true; abierto = null; d.classList.remove('con-pop');
     document.body.style.cssText = ''; scrollTo({ top: y0, behavior: 'instant' });
     if (devolver) volver?.focus({ preventScroll: true });
   }
@@ -241,7 +241,6 @@
   /* ---------- WOW: planos de cocina ---------- */
   const LAMINAS = [
     { id: 'noquis', nom: 'Ñoquis de ricota', corto: 'Ñoquis', desc: 'Shiitake, morillas y su salsa, en plato hondo.', tag: 'Principal' },
-    { id: 'cordero', nom: 'Cordero', corto: 'Cordero', desc: 'Costillar a punto, cintas de zucchini, albahaca y puré.', tag: 'Principal' },
     { id: 'langostinos', nom: 'Langostinos', corto: 'Langostinos', desc: 'A la plancha, con crema de arvejas y hojas verdes, en cuenco de barro.', tag: 'Principal' },
     { id: 'bife', nom: 'Lomo y espárragos', corto: 'Lomo', desc: 'Lomo jugoso, espárragos verdes y pesto.', tag: 'Principal' },
     { id: 'frutillas', nom: 'Frutillas y crema', corto: 'Frutillas', desc: 'Frutillas, cítricos confitados y crema sobre coulis.', tag: 'Postre' },
@@ -285,23 +284,23 @@
     pon(50);
     pre(i + 1);
   }
-  let demoHecha = false;
+  let demoHecha = false, tocado = false;
   async function demo() {
     if (demoHecha) return; demoHecha = true; pre(1);
-    await espera(700); if (arrastrando) return;
-    pon(96); await espera(650); if (arrastrando) return;
-    pon(6); await espera(800); if (arrastrando) return;
+    await espera(700); if (tocado) return;
+    pon(96); await espera(650); if (tocado) return;
+    pon(6); await espera(800); if (tocado) return;
     pon(50);
   }
   const posX = (e) => { const r = plato.getBoundingClientRect(); return (e.clientX - r.left) / r.width * 100; };
   const fino = matchMedia('(hover: hover) and (pointer: fine)');
   plato.addEventListener('pointermove', (e) => {
     if (arrastrando) { pon(posX(e), false); return; }
-    if (e.pointerType === 'mouse' && fino.matches) { demoHecha = true; pon(posX(e), false); }
+    if (e.pointerType === 'mouse' && fino.matches) { demoHecha = true; tocado = true; pon(posX(e), false); }
   });
   plato.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse' && !arrastrando) pon(50); });
   plato.addEventListener('pointerdown', (e) => {
-    arrastrando = true; demoHecha = true;
+    arrastrando = true; demoHecha = true; tocado = true;
     plato.setPointerCapture(e.pointerId);
     pon(posX(e), e.pointerType === 'mouse');
   });
@@ -310,6 +309,7 @@
   plato.addEventListener('pointercancel', suelta);
   plato.addEventListener('dragstart', (e) => e.preventDefault());
   regla.addEventListener('keydown', (e) => {
+    tocado = true;
     if (e.key === 'ArrowLeft') { pon(x - 5); e.preventDefault(); }
     if (e.key === 'ArrowRight') { pon(x + 5); e.preventDefault(); }
   });

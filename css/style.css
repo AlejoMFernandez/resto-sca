@@ -523,3 +523,31 @@ html.con-fija .fija { translate: 0 0; visibility: visible; }
   .carta .cab { margin-bottom: 36px; }
 }
 .mapa .leaflet-control-attribution a { display: inline-block; padding: 8px 0; }
+
+/* revisión QA */
+.con-pop .kit-demo-pill { opacity: 0 !important; pointer-events: none !important; transform: translateY(24px) !important; }
+.fija { background: var(--papel); }
+.visor { touch-action: pan-y; }
+.visor-fig img { touch-action: pan-y; }
+.horarios { margin-top: 30px; }
+.horarios caption { padding: 0 0 12px; }
+.nota-l { display: none; }
+@media (max-width: 699px) {
+  .hA-plato { --D: min(86cqw, calc(100cqh - 104px), 760px); }
+  .hA-plato .cota { top: auto; bottom: -26px; }
+  .nota-1 { left: 10px; top: 8px; }
+  .nota-2 { right: 10px; left: auto; top: 8px; bottom: auto; }
+}
+@media (min-width: 700px) { .nota-l { display: inline; } }
+@media (max-width: 400px) {
+  .fija { gap: 8px; }
+  .fija .marca-r { flex: none; }
+  .fija .marca-txt small { display: none; }
+  .fija-res i { display: none; }
+  .fija .btn-indice, .fija-res { padding: 0 12px; }
+}
+@media (min-width: 1100px) {
+  .cajetin { right: 7px; bottom: 7px; border-right: 1px solid var(--grafito); border-bottom: 1px solid var(--grafito); }
+}
+.kit-x { border-radius: 0; width: 48px; height: 48px; border-color: var(--grafito); }
+.kit-pop__box { outline: 1px solid var(--grafito); outline-offset: -6px; }
