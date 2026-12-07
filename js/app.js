@@ -49,14 +49,14 @@
   $$('.rv').forEach((el) => io.observe(el));
 
   /* ---------- barra fija y píldora del panel ---------- */
-  const hero = $('.hA'), wow = $('.tablero');
+  const hero = $('.hA'), wow = $('.tablero'), pie = $('.pie');
   const vis = new Map();
   const ioBar = new IntersectionObserver((es) => {
     es.forEach((e) => vis.set(e.target, e.isIntersecting));
     d.classList.toggle('con-fija', !vis.get(hero));
-    d.classList.toggle('pill-off', !!vis.get(hero) || (celu && !!vis.get(wow)));
+    d.classList.toggle('pill-off', !!vis.get(hero) || !!vis.get(wow) || !!vis.get(pie));
   }, { threshold: 0, rootMargin: '-64px 0px 0px 0px' });
-  ioBar.observe(hero); ioBar.observe(wow);
+  ioBar.observe(hero); ioBar.observe(wow); ioBar.observe(pie);
 
   /* ---------- popups propios (índice, evento, torta) ---------- */
   let abierto = null, volver = null, y0 = 0;

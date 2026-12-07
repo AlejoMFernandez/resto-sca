@@ -551,3 +551,5 @@ html.con-fija .fija { translate: 0 0; visibility: visible; }
 }
 .kit-x { border-radius: 0; width: 48px; height: 48px; border-color: var(--grafito); }
 .kit-pop__box { outline: 1px solid var(--grafito); outline-offset: -6px; }
+
+@media (max-width: 400px) { .vd-tabs { gap: 6px; } .vd-tab { padding: 0 11px; font-size: 11px; letter-spacing: .08em; } .nota { gap: 6px; font-size: 10.5px; } .nota-1 { left: 8px; } .nota-2 { right: 8px; } }
