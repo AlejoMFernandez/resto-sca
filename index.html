@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Restó.SCA · Cocina de autor de Magui Piaggio en Recoleta</title>
+<meta name="description" content="Restó, cocina de autor de la chef Magui Piaggio en la Sociedad Central de Arquitectos. Guía Michelin 2026 y N° 82 de Latin America's 50 Best. Montevideo 938, Recoleta.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Restó.SCA">
+<meta property="og:url" content="https://resto-sca.vercel.app/">
+<meta property="og:title" content="Restó.SCA · Cocina de autor en Recoleta">
+<meta property="og:description" content="Michelin 2026 y 50 Best N° 82. Reservá tu mesa, mirá los platos y los maridajes.">
+<meta property="og:image" content="https://resto-sca.vercel.app/img/og.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Restó.SCA: cocina de autor en la casa de los arquitectos. Guía Michelin 2026 y 50 Best N° 82.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://resto-sca.vercel.app/img/og.jpg?v=1">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="icon" href="img/favicon.png">
+<script>
+  (function () {
+    var d = document.documentElement;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && new URLSearchParams(location.search).get('intro') !== '0') d.classList.add('con-intro');
+  })();
+</script>
+<link rel="preload" href="fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-mono-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fuentes.css?v=1">
+<link rel="stylesheet" href="kit/kit.css?v=1">
+<link rel="stylesheet" href="kit/mapa.css?v=1">
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+
+<!-- La R de Restó: tenedor + copa + cuchara -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="r-logo" viewBox="0 0 84 124">
+    <rect x="6" y="0" width="2.6" height="30"/>
+    <rect x="12" y="0" width="2.6" height="30"/>
+    <rect x="18" y="0" width="6.4" height="117"/>
+    <path d="M28 0H55c6.5 11 7.6 28 0 39.5C49.6 47.5 40.5 51 28 51Z"/>
+    <path d="M28.6 51.5c6.4 12 15 27.6 25.6 39.2 5.6 6.2 13 10.6 19.8 10.8 2 0 3.4 1.2 1.6 2.6-6.6 4.8-18.6 3.4-26.4-3.2C39.4 93 32.6 78.6 28 63.5Z"/>
+    <rect x="18" y="113" width="40" height="4.4"/>
+  </symbol>
+</svg>
+
+<!-- INTRO: el compás dibuja el plato y se abre -->
+<div class="introA" aria-hidden="true">
+  <svg class="introA-svg" viewBox="-160 -160 320 320">
+    <circle class="ia-guia" r="128"/>
+    <circle class="ia-traza" r="128" pathLength="100"/>
+    <g class="ia-brazo"><line x1="0" y1="0" x2="0" y2="-128"/><circle cx="0" cy="-128" r="3.4"/></g>
+    <line class="ia-eje" x1="-150" y1="0" x2="150" y2="0"/>
+    <line class="ia-eje" x1="0" y1="-150" x2="0" y2="150"/>
+    <use href="#r-logo" class="ia-r" x="-28" y="-44" width="56" height="83"/>
+  </svg>
+</div>
+
+<!-- Barra fija: aparece al pasar el hero -->
+<header class="fija" aria-label="Navegación">
+  <a class="marca" href="#inicio" aria-label="Restó, inicio">
+    <svg class="marca-r" aria-hidden="true"><use href="#r-logo"/></svg>
+    <span class="marca-txt">Restó<small>.SCA</small></span>
+  </a>
+  <nav class="indice" aria-label="Índice de láminas">
+    <a href="#platos"><b>L.02</b> Platos</a>
+    <a href="#cocina"><b>L.04</b> La cocinera</a>
+    <a href="#maridajes"><b>L.05</b> Maridajes</a>
+    <a href="#encargos"><b>L.06</b> Eventos y tortas</a>
+    <a href="#llegar"><b>L.08</b> Cómo llegar</a>
+  </nav>
+  <button class="btn-indice" type="button" data-abre="menu" aria-haspopup="dialog">Índice</button>
+  <button class="fija-res" type="button" data-kit-open="reservas"><span>Reservar</span><i aria-hidden="true"></i></button>
+</header>
+
+<main id="inicio">
+
+<!-- ========== L.01 · HERO ========== -->
+<section class="hA" aria-labelledby="hA-tit">
+  <div class="hoja">
+    <header class="barra">
+      <a class="marca" href="#inicio" aria-label="Restó, inicio">
+        <svg class="marca-r" aria-hidden="true"><use href="#r-logo"/></svg>
+        <span class="marca-txt">Restó<small>.SCA</small></span>
+      </a>
+      <nav class="indice" aria-label="Índice">
+        <a href="#platos"><b>L.02</b> Platos</a>
+        <a href="#maridajes"><b>L.05</b> Maridajes</a>
+        <a href="#encargos"><b>L.06</b> Eventos y tortas</a>
+        <a href="#llegar"><b>L.08</b> Cómo llegar</a>
+      </nav>
+      <button class="btn-indice" type="button" data-abre="menu" aria-haspopup="dialog">Índice</button>
+    </header>
+
+    <div class="hA-campo">
+      <span class="eje eje-h" aria-hidden="true"></span>
+      <span class="eje eje-v" aria-hidden="true"></span>
+      <figure class="hA-plato">
+        <svg class="aros" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="aro aro-1" cx="50" cy="50" r="49.4" pathLength="100"/>
+          <circle class="aro aro-2" cx="50" cy="50" r="31" pathLength="100"/>
+        </svg>
+        <img class="hA-img" src="img/cordero-1000.webp" srcset="img/cordero-620.webp 620w, img/cordero-1000.webp 1000w" sizes="(min-width: 1100px) 46vw, 82vw" width="1000" height="1000" alt="Cordero de Restó visto desde arriba, en plato blanco" fetchpriority="high" decoding="async">
+        <span class="cota" aria-hidden="true"><i></i><em>planta · esc. 1:1</em><i></i></span>
+      </figure>
+      <p class="nota nota-1"><span class="n">1</span><span>Guía Michelin <br>2026</span></p>
+      <p class="nota nota-2"><span class="n">2</span><span>Latin America's 50 Best <br>· N° 82</span></p>
+    </div>
+
+    <aside class="cajetin" aria-label="Datos de Restó">
+      <div class="cj-tit">
+        <span class="cj-k">Lámina 01 · Obra</span>
+        <h1 id="hA-tit">Cocina de autor <em>en la casa de los arquitectos</em></h1>
+      </div>
+      <div class="cj-c"><span class="cj-k">Chef</span>Magui Piaggio</div>
+      <div class="cj-c"><span class="cj-k">Dónde</span>Montevideo 938 · Recoleta</div>
+      <button class="cj-cta" type="button" data-kit-open="reservas"><span>Reservar mesa</span><i aria-hidden="true"></i></button>
+    </aside>
+  </div>
+</section>
+
+<!-- ========== L.02 · PLANOS DE COCINA (WOW) ========== -->
+<section class="sec wow" id="platos" aria-labelledby="wow-tit">
+  <div class="cab rv cab--centro">
+    <p class="kick">L.02 · Planos de cocina</p>
+    <h2 id="wow-tit">Cada plato, <em>en planta</em></h2>
+    <p class="bajada">Pasá la regla sobre el plato: de un lado el dibujo, del otro el plato servido.</p>
+  </div>
+
+  <div class="tablero rv">
+    <div class="tb-escena">
+      <div class="tb-plato" style="--x:50%">
+        <svg class="aros" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="aro aro-1" cx="50" cy="50" r="49.4" pathLength="100"/>
+          <circle class="aro aro-2" cx="50" cy="50" r="31" pathLength="100"/>
+          <line class="aro-eje" x1="-4" y1="50" x2="104" y2="50"/>
+          <line class="aro-eje" x1="50" y1="-4" x2="50" y2="104"/>
+        </svg>
+        <img class="tb-plano" src="img/noquis-plano-620.webp" srcset="img/noquis-plano-620.webp 620w, img/noquis-plano-1000.webp 1000w" sizes="(min-width: 1200px) 560px, 80vw" width="1000" height="1000" alt="" loading="lazy" decoding="async">
+        <img class="tb-foto" src="img/noquis-620.webp" srcset="img/noquis-620.webp 620w, img/noquis-1000.webp 1000w" sizes="(min-width: 1200px) 560px, 80vw" width="1000" height="1000" alt="Ñoquis de ricota de Restó, vistos desde arriba" loading="lazy" decoding="async">
+        <span class="tb-rot tb-rot-izq" aria-hidden="true">Plano</span>
+        <span class="tb-rot tb-rot-der" aria-hidden="true">Plato</span>
+        <div class="regla" role="slider" tabindex="0" aria-label="Regla: mové para ver el plano o el plato" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <span class="regla-linea"></span>
+          <span class="regla-tope"><i></i><i></i></span>
+        </div>
+      </div>
+    </div>
+    <div class="tb-lado">
+      <div class="tb-tabs" role="tablist" aria-label="Láminas"></div>
+      <div class="tb-cajetin" aria-live="polite">
+        <div class="tc-fila"><span class="cj-k">Lámina</span><span class="tc-num">01</span></div>
+        <h3 class="tc-nom">Ñoquis de ricota</h3>
+        <p class="tc-desc">Shiitake, morillas y su salsa, en plato hondo.</p>
+        <div class="tc-pie">
+          <span class="tc-tag">Principal</span>
+          <button class="tc-cta" type="button" data-kit-open="reservas">Reservar para probarlo</button>
+        </div>
+      </div>
+      <p class="tb-nota">La carta cambia con la temporada: estos platos son de las últimas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== L.03 · DE LA COCINA (carta vidriera) ========== -->
+<section class="sec carta" id="carta" aria-labelledby="carta-tit">
+  <div class="cab rv">
+    <p class="kick">L.03 · Cuadro de platos</p>
+    <h2 id="carta-tit">De la cocina <em>de esta temporada</em></h2>
+    <p class="bajada">Producto argentino y técnica de autor. La carta cambia con la estación: estos son algunos de los platos que salen hoy del pase.</p>
+  </div>
+  <div class="vd rv">
+    <div class="vd-tabs" role="tablist" aria-label="Partes de la carta"></div>
+    <div class="vd-grilla"></div>
+    <p class="vd-info" aria-live="polite"><b></b><span></span></p>
+    <div class="vd-pie">
+      <p class="vd-ref"></p>
+      <a class="link-cota" href="carta/">Ver la carta completa <i aria-hidden="true"></i></a>
+    </div>
+  </div>
+  <div data-kit="carta" data-kit-pedir="false" class="kit-oculta" aria-hidden="true"></div>
+</section>
+
+<!-- ========== L.04 · LA COCINERA ========== -->
+<section class="sec cocina" id="cocina" aria-labelledby="cocina-tit">
+  <div class="cocina-grid">
+    <figure class="retrato rv">
+      <span class="cota-v" aria-hidden="true"><i></i><em>alt. 1:1</em><i></i></span>
+      <div class="retrato-foto">
+        <img src="img/chef-600.webp" srcset="img/chef-600.webp 600w, img/chef-1000.webp 1000w" sizes="(min-width: 1100px) 520px, 90vw" width="1000" height="1250" alt="La chef Magui Piaggio en el salón de Restó" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="cj-k">Det. A · Magui Piaggio en el salón</figcaption>
+    </figure>
+    <div class="cocina-txt rv">
+      <p class="kick">L.04 · La cocinera</p>
+      <h2 id="cocina-tit">Magui <em>Piaggio</em></h2>
+      <p class="lead">Restó funciona desde hace más de veinte años adentro de la Sociedad Central de Arquitectos, una casa fundada en 1886. Hoy la cocina es de Magui: producto argentino, técnica francesa y mediterránea, y una carta que se mueve con la temporada.</p>
+      <dl class="datos">
+        <div><dt>1886</dt><dd>se funda la Sociedad Central de Arquitectos</dd></div>
+        <div><dt>2026</dt><dd>seleccionado por la Guía Michelin</dd></div>
+        <div><dt>N° 82</dt><dd>en Latin America's 50 Best Restaurants</dd></div>
+      </dl>
+      <div class="tira">
+        <figure><img src="img/chef2-540.webp" width="540" height="960" alt="Magui Piaggio sonriendo en el salón" loading="lazy" decoding="async"><figcaption class="cj-k">Det. B</figcaption></figure>
+        <figure><img src="img/pase-540.webp" width="540" height="586" alt="Magui con un plato recién salido del pase" loading="lazy" decoding="async"><figcaption class="cj-k">Det. C · el pase</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== L.05 · NOCHES DE MARIDAJE ========== -->
+<section class="sec maridaje" id="maridajes" aria-labelledby="mar-tit">
+  <div class="cab rv">
+    <p class="kick">L.05 · Noches de maridaje</p>
+    <h2 id="mar-tit">Una bodega <em>se sienta a la mesa</em></h2>
+    <p class="bajada">Cada tanto, una bodega arma un menú de pasos con Magui. Ya pasaron Luca, Monteviejo y Baron B.</p>
+  </div>
+  <div class="mar-grid">
+    <figure class="mar-foto rv">
+      <img src="img/copa-700.webp" srcset="img/copa-700.webp 700w, img/copa-1200.webp 1200w" sizes="(min-width: 1100px) 420px, 90vw" width="1200" height="1500" alt="Copa de vino blanco en una mesa de Restó" loading="lazy" decoding="async">
+    </figure>
+    <article class="menu-imp rv" aria-labelledby="mb-tit">
+      <header>
+        <p class="cj-k">La última noche</p>
+        <h3 id="mb-tit">Baron B <em>· menú de cinco pasos</em></h3>
+      </header>
+      <ol class="pasos">
+        <li><span>Amuse bouche</span><p>Copa de Baron B Brut Rosé</p></li>
+        <li><span>Entrada</span><p>Milhojas de papa, trucha del Comahue curada, endivias y alcaparrones</p></li>
+        <li><span>Principal</span><p>Pechuga de pato Pekín, salsa de caqui y naranja, nabiza</p></li>
+        <li><span>Pre postre</span><p>Quesos Champs-Élysées</p></li>
+        <li><span>Postre</span><p>Tocinillo del cielo, crema de mascarpone y piña</p></li>
+      </ol>
+      <footer class="mb-pie">
+        <p><b>$220.000 para dos</b> · con una botella de Baron B Brut Nature cada dos personas, café y petit four.</p>
+      </footer>
+      <div class="proxima" data-proxima>
+        <div class="px-txt">
+          <span class="cj-k">La próxima</span>
+          <p class="px-fecha">Fecha a anunciar</p>
+          <p class="px-sub">Te avisamos por WhatsApp apenas se confirme la bodega.</p>
+        </div>
+        <a class="cj-cta px-cta" href="https://wa.me/5491130732352?text=Hola%20Rest%C3%B3%2C%20quiero%20que%20me%20avisen%20de%20la%20pr%C3%B3xima%20noche%20de%20maridaje" target="_blank" rel="noopener"><span>Avisame</span><i aria-hidden="true"></i></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== L.06 · EVENTOS Y TORTAS ========== -->
+<section class="sec encargos" id="encargos" aria-labelledby="enc-tit">
+  <div class="cab rv">
+    <p class="kick">L.06 · Por encargo</p>
+    <h2 id="enc-tit">Eventos y tortas <em>de la casa</em></h2>
+  </div>
+  <div class="enc-grid">
+    <article class="enc rv">
+      <div class="enc-foto"><img src="img/eventos-640.webp" width="640" height="523" alt="Magui Piaggio con una mesa de platos para un evento" loading="lazy" decoding="async"></div>
+      <div class="enc-txt">
+        <span class="cj-k">Det. D · Sociales y corporativos</span>
+        <h3>El salón de la SCA, para tu evento</h3>
+        <p>Almuerzos de trabajo, cumpleaños y cenas privadas con la cocina de Magui. Contanos qué tenés en mente y armamos el menú.</p>
+        <button class="cj-cta" type="button" data-abre="evento"><span>Armá tu evento</span><i aria-hidden="true"></i></button>
+      </div>
+    </article>
+    <article class="enc rv">
+      <div class="enc-foto"><img src="img/torta-640.webp" width="640" height="683" alt="Torta de hojaldre y dulce de leche de Restó" loading="lazy" decoding="async"></div>
+      <div class="enc-txt">
+        <span class="cj-k">Det. E · Tortas por encargo</span>
+        <h3>La torta de la casa, para llevar</h3>
+        <p>Las mismas manos que hacen los postres del restó. Pedila con unos días de anticipación y la retirás en Montevideo 938.</p>
+        <button class="cj-cta" type="button" data-abre="torta"><span>Encargá tu torta</span><i aria-hidden="true"></i></button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== L.07 · EL SALÓN ========== -->
+<section class="sec salon" id="salon" aria-labelledby="salon-tit">
+  <div class="salon-cab rv">
+    <p class="kick">L.07 · El salón</p>
+    <h2 id="salon-tit">A rayas <em>y a mantel</em></h2>
+  </div>
+  <div class="galeria rv" data-galeria>
+    <button class="gal-it gal-it--g" type="button" data-foto="0"><img src="img/salon-700.webp" srcset="img/salon-700.webp 700w, img/salon-1200.webp 1200w" sizes="(min-width: 1100px) 40vw, 78vw" width="1200" height="1500" alt="Mesa del salón con planta y copa de vino blanco" loading="lazy" decoding="async"></button>
+    <button class="gal-it" type="button" data-foto="1"><img src="img/salon-mesera-700.webp" srcset="img/salon-mesera-700.webp 700w, img/salon-mesera-1200.webp 1200w" sizes="(min-width: 1100px) 20vw, 78vw" width="1200" height="1500" alt="Postre servido delante de la pared a rayas" loading="lazy" decoding="async"></button>
+    <button class="gal-it" type="button" data-foto="2"><img src="img/salon-manos-700.webp" srcset="img/salon-manos-700.webp 700w, img/salon-manos-1200.webp 1200w" sizes="(min-width: 1100px) 20vw, 78vw" width="1200" height="1500" alt="Entrada servida en cuencos de madera" loading="lazy" decoding="async"></button>
+    <button class="gal-it" type="button" data-foto="3"><img src="img/mesa-700.webp" srcset="img/mesa-700.webp 700w, img/mesa-1200.webp 1200w" sizes="(min-width: 1100px) 20vw, 78vw" width="1200" height="1500" alt="Mesa puesta con copas y servilletas" loading="lazy" decoding="async"></button>
+    <button class="gal-it" type="button" data-foto="4"><img src="img/copa-700.webp" srcset="img/copa-700.webp 700w, img/copa-1200.webp 1200w" sizes="(min-width: 1100px) 20vw, 78vw" width="1200" height="1500" alt="Copa de vino blanco en el salón" loading="lazy" decoding="async"></button>
+  </div>
+</section>
+
+<!-- ========== L.08 · CÓMO LLEGAR ========== -->
+<section class="sec llegar" id="llegar" aria-labelledby="llegar-tit">
+  <div class="llegar-grid">
+    <div class="llegar-txt rv">
+      <p class="kick">L.08 · Cómo llegar</p>
+      <h2 id="llegar-tit">Montevideo <em>938</em></h2>
+      <p class="dir">Recoleta, adentro de la Sociedad Central de Arquitectos.</p>
+      <p class="estado" data-estado><i></i><span>Horarios</span></p>
+      <table class="horarios">
+        <caption class="cj-k">Horarios</caption>
+        <tbody>
+          <tr><th scope="row">Lunes a miércoles</th><td>Almuerzo 12:00 a 15:00 hs</td></tr>
+          <tr><th scope="row">Jueves y viernes</th><td>Almuerzo 12:00 a 15:00 hs<br>Cena 20:00 a 23:00 hs</td></tr>
+          <tr><th scope="row">Sábados y domingos</th><td>Cerrado</td></tr>
+        </tbody>
+      </table>
+      <div class="acc">
+        <button class="cj-cta" type="button" data-kit-open="reservas"><span>Reservar mesa</span><i aria-hidden="true"></i></button>
+        <a class="btn-linea" href="https://wa.me/5491130732352" target="_blank" rel="noopener">WhatsApp · 11 3073-2352</a>
+      </div>
+      <p class="tel">Teléfono 4816-6711 · también reservan por <a href="https://restosca.meitre.com" target="_blank" rel="noopener">Meitre</a></p>
+    </div>
+    <div class="mapa-caja rv">
+      <div class="mapa" data-kit-mapa data-lat="-34.5979961" data-lng="-58.3898313" data-zoom="16" data-nombre="Restó.SCA" data-direccion="Montevideo 938, Recoleta" data-filtro="grayscale(.55) sepia(.18)" data-globo-alto="58">
+        <template data-kit-mapa-pin><span class="pin"><svg aria-hidden="true"><use href="#r-logo"/></svg></span></template>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="pie-in">
+    <a class="pie-marca" href="#inicio" aria-label="Restó, volver arriba"><svg aria-hidden="true"><use href="#r-logo"/></svg><span>Restó<small>.SCA</small></span></a>
+    <p>Montevideo 938, Recoleta · Ciudad de Buenos Aires</p>
+    <p><a href="https://www.instagram.com/resto.sca/" target="_blank" rel="noopener">Instagram @resto.sca</a> · <a href="carta/">Carta</a></p>
+  </div>
+  <p class="credito">Sitio desarrollado por <a href="https://alejomfernandez.com.ar" target="_blank" rel="noopener">Alejo Martín Fernández</a></p>
+</footer>
+
+<!-- Menú índice -->
+<div class="pop" id="menu" role="dialog" aria-modal="true" aria-label="Índice" hidden>
+  <div class="pop-hoja pop-hoja--menu">
+    <div class="pop-cab"><span class="cj-k">Índice de láminas</span><button class="pop-x" type="button" data-cierra aria-label="Cerrar">×</button></div>
+    <ol class="menu-lista">
+      <li><a href="#inicio" data-cierra><b>L.01</b>Inicio</a></li>
+      <li><a href="#platos" data-cierra><b>L.02</b>Planos de cocina</a></li>
+      <li><a href="#carta" data-cierra><b>L.03</b>De la cocina</a></li>
+      <li><a href="#cocina" data-cierra><b>L.04</b>La cocinera</a></li>
+      <li><a href="#maridajes" data-cierra><b>L.05</b>Maridajes</a></li>
+      <li><a href="#encargos" data-cierra><b>L.06</b>Eventos y tortas</a></li>
+      <li><a href="#salon" data-cierra><b>L.07</b>El salón</a></li>
+      <li><a href="#llegar" data-cierra><b>L.08</b>Cómo llegar</a></li>
+    </ol>
+    <button class="cj-cta" type="button" data-cierra data-kit-open="reservas"><span>Reservar mesa</span><i aria-hidden="true"></i></button>
+  </div>
+</div>
+
+<!-- Popup: evento -->
+<div class="pop" id="evento" role="dialog" aria-modal="true" aria-labelledby="ev-tit" hidden>
+  <form class="pop-hoja" data-form="evento" novalidate>
+    <div class="pop-cab"><span class="cj-k">Det. D · Eventos</span><button class="pop-x" type="button" data-cierra aria-label="Cerrar">×</button></div>
+    <h3 id="ev-tit">Armá tu evento</h3>
+    <fieldset class="seg"><legend class="cj-k">Tipo</legend>
+      <label><input type="radio" name="tipo" value="Social" checked><span>Social</span></label>
+      <label><input type="radio" name="tipo" value="Corporativo"><span>Corporativo</span></label>
+    </fieldset>
+    <div class="campos">
+      <label class="campo"><span>Fecha tentativa</span><input name="fecha" type="date" required></label>
+      <label class="campo"><span>Personas</span><input name="personas" type="number" inputmode="numeric" min="2" max="200" value="12" required></label>
+      <label class="campo campo--full"><span>Tu nombre</span><input name="nombre" autocomplete="name" required></label>
+      <label class="campo campo--full"><span>Qué tenés en mente</span><textarea name="idea" rows="3" maxlength="400" placeholder="Almuerzo de trabajo, cumpleaños, cena privada…"></textarea></label>
+    </div>
+    <p class="pop-err" role="alert"></p>
+    <button class="cj-cta" type="submit"><span>Enviar por WhatsApp</span><i aria-hidden="true"></i></button>
+  </form>
+</div>
+
+<!-- Popup: torta -->
+<div class="pop" id="torta" role="dialog" aria-modal="true" aria-labelledby="to-tit" hidden>
+  <form class="pop-hoja" data-form="torta" novalidate>
+    <div class="pop-cab"><span class="cj-k">Det. E · Tortas por encargo</span><button class="pop-x" type="button" data-cierra aria-label="Cerrar">×</button></div>
+    <h3 id="to-tit">Encargá tu torta</h3>
+    <fieldset class="seg"><legend class="cj-k">Para cuántos</legend>
+      <label><input type="radio" name="tam" value="6 a 8 personas" checked><span>6 a 8</span></label>
+      <label><input type="radio" name="tam" value="10 a 12 personas"><span>10 a 12</span></label>
+      <label><input type="radio" name="tam" value="15 o más personas"><span>15 o más</span></label>
+    </fieldset>
+    <div class="campos">
+      <label class="campo"><span>Para el día</span><input name="fecha" type="date" required></label>
+      <label class="campo"><span>Tu nombre</span><input name="nombre" autocomplete="name" required></label>
+      <label class="campo campo--full"><span>Sabor o idea</span><textarea name="idea" rows="3" maxlength="400" placeholder="Hojaldre y dulce de leche, frutos rojos, una dedicatoria…"></textarea></label>
+    </div>
+    <p class="pop-nota">Se retira en Montevideo 938 de lunes a viernes, de 12:00 a 15:00 hs. La seña y el precio se confirman por WhatsApp.</p>
+    <p class="pop-err" role="alert"></p>
+    <button class="cj-cta" type="submit"><span>Enviar por WhatsApp</span><i aria-hidden="true"></i></button>
+  </form>
+</div>
+
+<!-- Visor de fotos -->
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Fotos del salón" hidden>
+  <button class="visor-x" type="button" data-cierra aria-label="Cerrar">×</button>
+  <button class="visor-nav visor-ant" type="button" aria-label="Foto anterior">‹</button>
+  <figure class="visor-fig"><img alt=""><figcaption class="cj-k"></figcaption></figure>
+  <button class="visor-nav visor-sig" type="button" aria-label="Foto siguiente">›</button>
+</div>
+
+<script src="js/app.js?v=1" defer></script>
+<script type="module" src="js/kit-init.js?v=1"></script>
+</body>
+</html>

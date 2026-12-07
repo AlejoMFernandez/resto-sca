@@ -1,0 +1,295 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "resto-sca",
+ "nombre": "Restó.SCA",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491130732352",
+ "instagram": "resto.sca",
+ "prefijoPedido": "RS",
+ "direccion": "Montevideo 938, Recoleta",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo.png",
+  "logoPanel": "img/logo-claro.png",
+  "logoClaro": "img/logo-claro.png",
+  "favicon": "img/favicon.png",
+  "isotipo": "img/isotipo.svg",
+  "colores": {
+   "fondo": "#F4F1EA",
+   "superficie": "#FFFFFF",
+   "texto": "#24211F",
+   "primario": "#7A1F2B",
+   "acento": "#DDB04F",
+   "borde": "#CFC7B8"
+  },
+  "fuentes": {
+   "titulos": "'Bodoni Moda', Georgia, serif",
+   "texto": "'Inter Tight', system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "recta",
+   "sombra": "ninguna",
+   "borde": "1.5px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": false,
+  "reservas": true,
+  "admin": true,
+  "cartaQR": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "12:00",
+    "15:00"
+   ]
+  ],
+  "mar": [
+   [
+    "12:00",
+    "15:00"
+   ]
+  ],
+  "mie": [
+   [
+    "12:00",
+    "15:00"
+   ]
+  ],
+  "jue": [
+   [
+    "12:00",
+    "15:00"
+   ],
+   [
+    "20:00",
+    "23:00"
+   ]
+  ],
+  "vie": [
+   [
+    "12:00",
+    "15:00"
+   ],
+   [
+    "20:00",
+    "23:00"
+   ]
+  ],
+  "sab": [],
+  "dom": []
+ },
+ "reservas": {
+  "capacidad": 40,
+  "maxPersonas": 8,
+  "anticipacionMin": 60,
+  "diasAdelante": 30,
+  "duracionMin": 120,
+  "servicios": [
+   {
+    "id": "almuerzo",
+    "nombre": "Almuerzo",
+    "dias": [
+     "lun",
+     "mar",
+     "mie",
+     "jue",
+     "vie"
+    ],
+    "tandas": [
+     {
+      "nombre": "Almuerzo",
+      "turnos": [
+       "12:00",
+       "12:30",
+       "13:00",
+       "13:30",
+       "14:00"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cena",
+    "nombre": "Cena",
+    "dias": [
+     "jue",
+     "vie"
+    ],
+    "tandas": [
+     {
+      "nombre": "Cena",
+      "turnos": [
+       "20:00",
+       "20:30",
+       "21:00",
+       "21:30",
+       "22:00"
+      ]
+     }
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "id": "festejo",
+    "label": "Venimos a festejar algo"
+   },
+   {
+    "id": "maridaje",
+    "label": "Nos interesa el maridaje"
+   }
+  ]
+ },
+ "eventosTipos": [
+  {
+   "id": "maridaje",
+   "nombre": "Noche de maridaje"
+  }
+ ],
+ "eventos": [],
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "cartaQR": {
+  "pedir": false,
+  "estilo": "marca",
+  "textos": {
+   "titulo": "De la cocina de Restó"
+  }
+ },
+ "textos": {
+  "reservarMesa": "Reservar mesa",
+  "confirmarReserva": "Pedir la mesa",
+  "reservaLista": "Mesa en el plano",
+  "reservaListaSub": "{personas} · {dia} · {hora} hs. Te confirmamos por WhatsApp."
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "entradas",
+    "nombre": "Entradas"
+   },
+   {
+    "id": "principales",
+    "nombre": "Principales"
+   },
+   {
+    "id": "postres",
+    "nombre": "Postres"
+   }
+  ],
+  "productos": [
+   {
+    "id": "pulpo",
+    "categoria": "entradas",
+    "nombre": "Pulpo español",
+    "descripcion": "Romesco de piña ahumada, papas y brotes.",
+    "precio": null,
+    "foto": "img/v-pulpo.webp"
+   },
+   {
+    "id": "provoleta",
+    "categoria": "entradas",
+    "nombre": "Provoleta de búfala",
+    "descripcion": "Dulce de higos y hojas amargas.",
+    "precio": null,
+    "foto": "img/v-provoleta.webp"
+   },
+   {
+    "id": "trucha",
+    "categoria": "entradas",
+    "nombre": "Trucha de Bariloche curada",
+    "descripcion": "Arvejas, crema de la casa y crocante de cereal.",
+    "precio": null,
+    "foto": "img/v-trucha.webp"
+   },
+   {
+    "id": "noquis",
+    "categoria": "principales",
+    "nombre": "Ñoquis de ricota",
+    "descripcion": "Shiitake, morillas y su salsa.",
+    "precio": null,
+    "foto": "img/noquis-620.webp"
+   },
+   {
+    "id": "codorniz",
+    "categoria": "principales",
+    "nombre": "Codorniz rellena de estación",
+    "descripcion": "Crema de calabaza, arvejas y radicchio.",
+    "precio": null,
+    "foto": "img/v-codorniz.webp"
+   },
+   {
+    "id": "cordero",
+    "categoria": "principales",
+    "nombre": "Cordero",
+    "descripcion": "Costillar a punto, cintas de zucchini, albahaca y puré.",
+    "precio": null,
+    "foto": "img/cordero-620.webp"
+   },
+   {
+    "id": "pato",
+    "categoria": "principales",
+    "nombre": "Magret de pato",
+    "descripcion": "Puré de remolacha dorada, hojas y verdeo.",
+    "precio": null,
+    "foto": "img/v-pato.webp"
+   },
+   {
+    "id": "tagliolini",
+    "categoria": "principales",
+    "nombre": "Tagliolini con hongos",
+    "descripcion": "Pasta de la casa, hongos y queso estacionado.",
+    "precio": null,
+    "foto": "img/v-tagliolini.webp"
+   },
+   {
+    "id": "langostinos",
+    "categoria": "principales",
+    "nombre": "Langostinos",
+    "descripcion": "A la plancha, crema de arvejas y hojas verdes.",
+    "precio": null,
+    "foto": "img/langostinos-620.webp"
+   },
+   {
+    "id": "sorbet",
+    "categoria": "postres",
+    "nombre": "Sorbet de damascos y torrontés",
+    "descripcion": "Flores y fruta de estación.",
+    "precio": null,
+    "foto": "img/v-sorbet.webp"
+   },
+   {
+    "id": "frutillas",
+    "categoria": "postres",
+    "nombre": "Frutillas y crema",
+    "descripcion": "Cítricos confitados y coulis de frutillas.",
+    "precio": null,
+    "foto": "img/frutillas-620.webp"
+   },
+   {
+    "id": "chocolate",
+    "categoria": "postres",
+    "nombre": "Chocolate y helado",
+    "descripcion": "Cremoso de chocolate, crumble y helado de vainilla.",
+    "precio": null,
+    "foto": "img/v-chocolate.webp"
+   }
+  ]
+ },
+ "demoVersion": 1
+}
